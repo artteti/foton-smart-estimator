@@ -1,0 +1,17 @@
+[
+  {
+    "service": "Malowanie ścian",
+    "price": 40,
+    "unit": "m2"
+  },
+  {
+    "service": "Podłogi",
+    "price": 60,
+    "unit": "m2"
+  },
+  {
+    "service": "Płytki",
+    "price": 120,
+    "unit": "m2"
+  }
+]
